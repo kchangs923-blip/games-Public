@@ -1,7 +1,7 @@
 // 무럭무럭 텃밭마을 오프라인 도우미 (index.html 옆에 함께 올려요. 없어도 게임은 그대로 돼요)
 // index.html 과 class_bundle.json 은 언제나 인터넷에서 새것을 먼저 찾고, 인터넷이 끊겼을 때만 보관해 둔 것을 열어요.
 // 그래서 파일을 새로 올리면 다음에 열 때 바로 새 게임이 됩니다. 이 파일은 고치지 않아도 돼요.
-const BOX = 'muruk-7';
+const BOX = 'muruk-8';
 const CORE = ['index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 const at = name => new URL(name, self.registration.scope).href;
 const keep = async (key, res) => { try { await (await caches.open(BOX)).put(at(key), res); } catch { /* 자리가 모자라면 보관하지 않음 */ } };
